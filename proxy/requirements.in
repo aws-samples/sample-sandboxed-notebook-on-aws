@@ -56,7 +56,7 @@ websockets>=13.0
 # (batch/entity_discovery.py) — profiles small samples of S3/Athena/
 # DynamoDB sources directly in the proxy process, no MicroVM required.
 pandas>=2.0.0
-pyarrow>=14.0.0
+pyarrow>=26.0.1
 
 # Data Catalog MODEL-ARTIFACT schema reads (S3SchemaProvider._schema_from_* — runs in
 # the PROXY, not the VM). To show a saved model's input columns + classes in the panel:
